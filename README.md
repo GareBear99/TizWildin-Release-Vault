@@ -222,7 +222,7 @@ The monetized release list links every known public surface per track: SoundClou
 | SoundCloud public source pages / playlists | 3 |
 | YouTube individual visualizer/video links | 15 |
 | Facebook public page/post/video links | 21 |
-| Distributed/submitted release rows | 2 |
+| Distributed/submitted release rows | 4 |
 | Monetized release rows with extra cross-links | 16 |
 | Sample packs indexed | 11 |
 
@@ -303,6 +303,8 @@ See [`docs/PLATFORM_COVERAGE_AUDIT.md`](docs/PLATFORM_COVERAGE_AUDIT.md).
 |---|---|---:|---|---|
 | Johnny X Gooch | Johnny Gooch / TizWildin | Submitted / first distributed music-persona release; monetization notification shown on 30 Apr 2026 | [Source](https://soundcloud.com/tizwildin/johnny-x-gooch?in=tizwildin/sets/ascension&si=38e4bdd9c2584181b86d26b6a96701fc&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing) | [johnny-gooch-banner.jpg](assets/banners/johnny-gooch-banner.jpg) |
 | Dubbed Out Of Luck | TizWildin | Distribution release rejected for monetization on 29–30 Apr 2026; keep in distributor tracker | [Source](https://soundcloud.com/tizwildin/sets/dubbed_out_of_luck?si=15ba5c940a7a4e528d11cbb35c8fdca0&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing) | Pending |
+| Genie | TizWildin | Released 13 Dec 2026; ISRC QZTH92540485; free radio submissions sent 24 Dec 2026 — see [releases/genie/RADIO-SUBMISSIONS.md](releases/genie/RADIO-SUBMISSIONS.md) | [Spotify](https://open.spotify.com/track/0mfSrT9EbNdu449RCpyw7h) | Pending |
+| Spatial Tides (Splash Master) | TizWildin | Distribution submitted 25 Dec 2026, In Review; ISRC QT6XZ2576974; UPC not yet displayed; release date 22 Jan 2027 — see [releases/spatial-tides-splash-master/DISTRIBUTION.md](releases/spatial-tides-splash-master/DISTRIBUTION.md) | [SoundCloud](https://soundcloud.com/tizwildin/spatial-tides-splash-master) | Pending |
 
 ## Banner Assets
 
