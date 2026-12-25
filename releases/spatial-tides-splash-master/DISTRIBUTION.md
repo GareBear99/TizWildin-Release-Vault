@@ -22,8 +22,8 @@ TizWildin, "Spatial Tides (Splash Master)" is a separate single, not the start o
 | Services selected | All 23 streaming and download services, including Spotify, Apple Music, Amazon Music, YouTube Music, TIDAL, Deezer, and Pandora, plus Facebook & Instagram and TikTok social platforms |
 | Artist profiles | Existing Genie profiles linked and verified before selection (Spotify artist 6YEvn3LKDw2KUCyaVkz1G9, Apple Music artist 1896042764); no duplicate artist page created |
 | Preview start | 1:10 |
-| Boost | Amplify not pressed; boost only after approval |
+| Boost | SoundCloud Amplify pressed once 25 Dec 2026 after Monetizing status verified live; Amplify Active confirmed. Distribution release itself remains In Review; this boost is the SoundCloud recommendation, not store approval |
 
 ## Still owed
 
-Read back the UPC and approval state from the SoundCloud dashboard after review, submit the Spotify editorial pitch by 15 January 2027 once the release is approved and visible in Spotify for Artists, add store links here and on the HUB and SoundCloud description when they exist, and boost only after approval. Update this record in the same pass as every status change; never record approved or live without dashboard or store proof.
+Read back the UPC and approval state from the SoundCloud dashboard after review, submit the Spotify editorial pitch by 15 January 2027 once the release is approved and visible in Spotify for Artists, add store links here and on the HUB and SoundCloud description when they exist. Update this record in the same pass as every status change; never record approved or live without dashboard or store proof.
